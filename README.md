@@ -1,596 +1,107 @@
-# 🚀 Complete Digital Marketing Roadmap
+<div align="center">
+
+# Complete Digital Marketing Roadmap with AI
+
+**Free public learning hub · Beginner to advanced foundations · Practical projects · SEO · Social Media · Analytics · AI Automation**
+
+[![Roadmap](https://img.shields.io/badge/Roadmap-120_Days-2563EB?style=for-the-badge)](roadmap/120-day-study-plan.md)
+[![Modules](https://img.shields.io/badge/Study_Phases-21-0D9488?style=for-the-badge)](#complete-learning-roadmap)
+[![Projects](https://img.shields.io/badge/Practice_Projects-18-7C3AED?style=for-the-badge)](portfolio/project-workbook.md)
+[![License](https://img.shields.io/badge/License-MIT-334155?style=for-the-badge)](LICENSE)
+
+**Maintained by [Anup Kumar Singh](https://github.com/anupdigitalgrowth), BCA student and Digital Marketing & AI learner.**
+
+[Explore my GitHub profile](https://github.com/anupdigitalgrowth) · [Visit my live portfolio](https://anupdigitalgrowth.github.io/Portfolio/)
+
+</div>
+
+## Start Here
+
+Learn digital marketing by connecting business objectives to strategy, implementation and measurement. This repository is an original, practical learning foundation for students, IT graduates, entry-level digital marketers, freelancers and aspiring agency owners. Platform-specific knowledge needs continued practice and current official documentation.
+
+| Learn | Practice | Build |
+|---|---|---|
+| [21 learning modules](#complete-learning-roadmap) | [120-day study plan](roadmap/120-day-study-plan.md) | [18 portfolio project briefs](portfolio/project-workbook.md) |
+| [Official learning resources](resources/official-learning-links.md) | [Marketing KPI formulas](resources/marketing-kpi-formulas.md) | [Downloadable templates](templates/README.md) |
+
+## Complete Learning Roadmap
+
+Each phase has a substantive guide with learning objectives, concepts, a worked example, practical lab, a deliverable, and an interview-style knowledge check. Extended topic lists guide further learning; not every topic is a standalone lesson.
+
+| Phase | Module | Learning outcome |
+|---:|---|---|
+| 01 | [Digital Marketing Foundations](01-digital-marketing-foundations/README.md) | Define a customer, business objective, offer and measurement plan. |
+| 02 | [Market Research & Keyword Research](02-market-keyword-research/README.md) | Find audience needs and map relevant search intent to content. |
+| 03 | [Search Engine Optimization (SEO)](03-seo/README.md) | Audit and improve crawlability, relevance, experience and organic search measurement. |
+| 04 | [Local SEO & Google Business Profile](04-local-seo/README.md) | Help an eligible local business communicate accurate location and services. |
+| 05 | [Content Marketing & Copywriting](05-content-marketing/README.md) | Create trustworthy assets aligned to a reader’s problem and stage. |
+| 06 | [Social Media Marketing & Community](06-social-media-marketing/README.md) | Design a platform-specific organic strategy with a measurable objective. |
+| 07 | [Google Ads & Paid Search](07-google-ads/README.md) | Plan a well-structured, measurable search campaign without unapproved spending. |
+| 08 | [Meta Ads (Facebook & Instagram)](08-meta-ads/README.md) | Develop a creative-led paid social campaign plan. |
+| 09 | [Email Marketing & Lead Generation](09-email-lead-generation/README.md) | Build a permission-based campaign and follow-up system. |
+| 10 | [Marketing Analytics, GA4 & Tracking](10-analytics-tracking/README.md) | Turn a measurement plan into validated business reports. |
+| 11 | [Conversion Rate Optimization & Landing Pages](11-cro-landing-pages/README.md) | Reduce friction and improve action completion through responsible testing. |
+| 12 | [CRM & Marketing Automation](12-crm-automation/README.md) | Design a reliable contact lifecycle and workflow. |
+| 13 | [AI for Digital Marketing & Prompt Engineering](13-ai-digital-marketing/README.md) | Use AI productively while controlling accuracy, confidentiality and bias. |
+| 14 | [AI Agents & Advanced Automation](14-ai-agents-automation/README.md) | Architect bounded marketing assistants with review and failure handling. |
+| 15 | [WordPress Website & Digital Marketing](15-wordpress-marketing/README.md) | Build a maintainable website aligned to visitor tasks. |
+| 16 | [E-commerce & Digital Commerce Marketing](16-ecommerce-marketing/README.md) | Improve discovery, product clarity, conversion and repeat purchase. |
+| 17 | [Personal Branding & LinkedIn Marketing](17-personal-branding/README.md) | Present a credible professional identity and useful work. |
+| 18 | [Digital Marketing Freelancing](18-freelancing/README.md) | Scope deliverable-based services and manage client expectations. |
+| 19 | [Ethical Client Acquisition & Lead Generation](19-client-acquisition/README.md) | Find relevant prospects and build respectful outreach systems. |
+| 20 | [Digital Product Marketing & Monetization](20-digital-products/README.md) | Build a credible offer and distribution plan for digital resources. |
+| 21 | [Digital Marketing Portfolio Projects](21-real-world-projects/README.md) | Turn knowledge into reproducible evidence. |
+
+## Practical Learning Workflow
+
+```mermaid
+flowchart LR
+  A[Learn] --> B[Research] --> C[Build]
+  C --> D[Measure] --> E[Review and document]
+  E --> B
+```
+
+1. Read a module and follow its official resources.
+2. Practice on a fictional, owned or authorized property.
+3. Document decision-making, evidence, screenshots and metric definitions.
+4. Clearly label simulations and planned work.
+5. Share your original deliverable in your own portfolio and improve it from feedback.
+
+## Free Practice Assets
+
+- [Marketing strategy brief](templates/marketing-brief.md)
+- [SEO audit CSV](templates/seo-audit.csv)
+- [Keyword research CSV](templates/keyword-research.csv)
+- [Social media content calendar CSV](templates/content-calendar.csv)
+- [Campaign performance CSV](templates/campaign-performance.csv)
+- [UTM measurement CSV](templates/utm-measurement.csv)
+- [AI marketing prompt template](templates/ai-prompt-template.md)
+- [Client proposal template](templates/client-proposal.md)
+- [Project case study template](templates/project-case-study.md)
+
+All sample rows are illustrative, not client or campaign data. No paid advertising or private credentials are required for the practice simulations.
+
+## Career Pathways
+
+- **Entry-level digital marketing:** complete research, SEO, content, social and measurement modules; prepare project case studies.
+- **SEO and content:** concentrate on phases 02–05 and document an authorized audit or clearly labeled demo.
+- **Performance marketing:** practice phases 07–10, learn targeting and attribution, and validate tracking before any approved spend.
+- **AI marketing:** study phases 12–14, build bounded workflows with human review, and test accuracy before using automation.
+- **Freelancing and agency:** work through phases 17–21, focus on specific deliverables and avoid guarantees of ranking, revenue or hiring.
+
+## More from Anup Digital Growth
+
+- [Anup Kumar Singh — GitHub profile](https://github.com/anupdigitalgrowth)
+- [Professional live portfolio](https://anupdigitalgrowth.github.io/Portfolio/)
+- [SEO Audit & Optimization project](https://github.com/anupdigitalgrowth/complete-seo-audit-optimization)
+- [WordPress IT Learning Platform](https://github.com/anupdigitalgrowth/wordpress-it-learning-platform)
+- [Indian Digital Growth](https://idg.indiandigitalgrowth.workers.dev/)
+- [Digital Study Notes](https://payhip.com/DigitalStudynote)
+
+If this resource is helpful, consider starring the repository or contributing an improvement. A star is completely optional.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=750&lines=Digital+Marketing+Roadmap;SEO+%7C+Social+Media+%7C+Paid+Ads;Content+%7C+Analytics+%7C+Automation;AI-Powered+Digital+Marketing" />
-</p>
+## Contributions and License
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Digital%20Marketing-Professional-00FF00?style=for-the-badge&logo=googleads&logoColor=white&labelColor=0D1117">
-  <img src="https://img.shields.io/badge/SEO-Advanced-00FF00?style=for-the-badge&logo=google&logoColor=white&labelColor=0D1117">
-  <img src="https://img.shields.io/badge/AI-Marketing-00FF00?style=for-the-badge&logo=openai&logoColor=white&labelColor=0D1117">
-</p>
+Please follow the [contribution guide](CONTRIBUTING.md). Maintainers can use the [discoverability checklist](resources/repository-discoverability.md). See the existing [MIT License](LICENSE). External resources retain their own terms.
 
-<p align="center">
-  <strong>Beginner → Job Ready → Freelance Ready → Professional → AI Marketer</strong>
-</p>
-
----
-
-# 📌 About This Repository
-
-This repository is a **practical Digital Marketing learning ecosystem**
-designed to take you from fundamental marketing concepts to professional,
-AI-powered marketing systems.
-
-## 🎯 What This Repository Covers
-
-- Marketing Strategy
-- SEO
-- Social Media Marketing
-- Content Marketing
-- Google Ads
-- Meta Ads
-- Email Marketing
-- Lead Generation
-- Analytics
-- Conversion Rate Optimization
-- CRM
-- Marketing Automation
-- AI Marketing
-- Freelancing
-- Personal Branding
-- Real-World Projects
-
-> 🎯 **Goal:** Learn → Practice → Build → Measure → Optimize → Get Job → Freelance → Scale
-
----
-
-# 🧭 Digital Marketing Roadmap
-
-## 🟢 PHASE 01 — DIGITAL MARKETING FOUNDATIONS
-
-Build a strong understanding of how marketing actually works.
-
-### Core Areas
-
-- [Digital Marketing Fundamentals](01-digital-marketing-foundations/digital-marketing-fundamentals.md)
-- [Marketing Funnel](01-digital-marketing-foundations/marketing-funnel.md)
-- [Customer Journey](01-digital-marketing-foundations/customer-journey.md)
-- [Buyer Persona](01-digital-marketing-foundations/buyer-persona.md)
-- [Target Audience](01-digital-marketing-foundations/target-audience.md)
-- [Market Research](01-digital-marketing-foundations/market-research.md)
-- [Competitor Analysis](01-digital-marketing-foundations/competitor-analysis.md)
-- [Branding](01-digital-marketing-foundations/branding.md)
-- [Marketing Objectives](01-digital-marketing-foundations/marketing-objectives.md)
-- [Offers](01-digital-marketing-foundations/offers.md)
-- [Calls-to-Action](01-digital-marketing-foundations/calls-to-action.md)
-- [Lead Generation](01-digital-marketing-foundations/lead-generation.md)
-- [Customer Acquisition](01-digital-marketing-foundations/customer-acquisition.md)
-- [Customer Retention](01-digital-marketing-foundations/customer-retention.md)
-- [Marketing KPIs](01-digital-marketing-foundations/marketing-kpis.md)
-
-📂 **Topics:** `01-digital-marketing-foundations/`
-
----
-
-## 🔵 PHASE 02 — KEYWORD & MARKET RESEARCH
-
-Learn how to understand customers, demand, search behavior and competitors.
-
-### Core Areas
-
-- [Market Research](02-market-keyword-research/market-research.md)
-- [Audience Research](02-market-keyword-research/audience-research.md)
-- [Search Intent](02-market-keyword-research/search-intent.md)
-- [Keyword Research](02-market-keyword-research/keyword-research.md)
-- [Keyword Clustering](02-market-keyword-research/keyword-clustering.md)
-- [Competitor Research](02-market-keyword-research/competitor-research.md)
-- [Content Gap Analysis](02-market-keyword-research/content-gap-analysis.md)
-- [Search Demand](02-market-keyword-research/search-demand.md)
-- [Commercial Intent](02-market-keyword-research/commercial-intent.md)
-- [Customer Pain Points](02-market-keyword-research/customer-pain-points.md)
-
-📂 **Topics:** `02-market-keyword-research/`
-
----
-
-## 🟣 PHASE 03 — SEO
-
-Learn how websites can become more discoverable through search engines.
-
-### Core Areas
-
-- [SEO Fundamentals](03-seo/seo-fundamentals.md)
-- [On-Page SEO](03-seo/on-page-seo.md)
-- [Technical SEO](03-seo/technical-seo.md)
-- [Off-Page SEO](03-seo/off-page-seo.md)
-- [Local SEO](03-seo/local-seo.md)
-- [Keyword Optimization](03-seo/keyword-optimization.md)
-- [Internal Linking](03-seo/internal-linking.md)
-- [Content Optimization](03-seo/content-optimization.md)
-- [Structured Data](03-seo/structured-data.md)
-- [SEO Audits](03-seo/seo-audits.md)
-- [Google Search Console](03-seo/google-search-console.md)
-- [SEO Reporting](03-seo/seo-reporting.md)
-
-📂 **Topics:** `03-seo/`
-
----
-
-## 🟠 PHASE 04 — LOCAL SEO
-
-Learn how local businesses can improve their online visibility.
-
-### Core Areas
-
-- [Google Business Profile](04-local-seo/google-business-profile.md)
-- [Google Maps](04-local-seo/google-maps.md)
-- [Local Keywords](04-local-seo/local-keywords.md)
-- [Local Landing Pages](04-local-seo/local-landing-pages.md)
-- [Reviews](04-local-seo/reviews.md)
-- [Citations](04-local-seo/citations.md)
-- [Local Content](04-local-seo/local-content.md)
-- [NAP Consistency](04-local-seo/nap-consistency.md)
-- [Local Competitor Analysis](04-local-seo/local-competitor-analysis.md)
-- [Local SEO Reporting](04-local-seo/local-seo-reporting.md)
-
-📂 **Topics:** `04-local-seo/`
-
----
-
-## 🟡 PHASE 05 — CONTENT MARKETING
-
-Learn how to create content that attracts, educates and converts audiences.
-
-### Core Areas
-
-- [Content Strategy](05-content-marketing/content-strategy.md)
-- [Content Research](05-content-marketing/content-research.md)
-- [Blogging](05-content-marketing/blogging.md)
-- [Articles](05-content-marketing/articles.md)
-- [Case Studies](05-content-marketing/case-studies.md)
-- [E-books](05-content-marketing/e-books.md)
-- [Lead Magnets](05-content-marketing/lead-magnets.md)
-- [Content Distribution](05-content-marketing/content-distribution.md)
-- [Content Repurposing](05-content-marketing/content-repurposing.md)
-- [Storytelling](05-content-marketing/storytelling.md)
-- [Copywriting](05-content-marketing/copywriting.md)
-
-📂 **Topics:** `05-content-marketing/`
-
----
-
-## 🔴 PHASE 06 — SOCIAL MEDIA MARKETING
-
-Learn how businesses build audiences and generate opportunities through social platforms.
-
-### Platforms
-
-- [Instagram](06-social-media-marketing/instagram.md)
-- [Facebook](06-social-media-marketing/facebook.md)
-- [LinkedIn](06-social-media-marketing/linkedin.md)
-- [YouTube](06-social-media-marketing/youtube.md)
-- [Pinterest](06-social-media-marketing/pinterest.md)
-- [X](06-social-media-marketing/x.md)
-- [TikTok](06-social-media-marketing/tiktok.md)
-
-### Core Areas
-
-- [Social Media Strategy](06-social-media-marketing/social-media-strategy.md)
-- [Content Planning](06-social-media-marketing/content-planning.md)
-- [Content Calendar](06-social-media-marketing/content-calendar.md)
-- [Reels](06-social-media-marketing/reels.md)
-- [Short-Form Content](06-social-media-marketing/short-form-content.md)
-- [Community Management](06-social-media-marketing/community-management.md)
-- [Engagement](06-social-media-marketing/engagement.md)
-- [Personal Branding](06-social-media-marketing/personal-branding.md)
-- [Social Media Analytics](06-social-media-marketing/social-media-analytics.md)
-- [Social Media Reporting](06-social-media-marketing/social-media-reporting.md)
-
-📂 **Topics:** `06-social-media-marketing/`
-
----
-
-## 🟢 PHASE 07 — GOOGLE ADS
-
-Learn paid search and performance marketing.
-
-### Core Areas
-
-- [Google Ads Fundamentals](07-google-ads/google-ads-fundamentals.md)
-- [Search Campaigns](07-google-ads/search-campaigns.md)
-- [Display Campaigns](07-google-ads/display-campaigns.md)
-- [Video Campaigns](07-google-ads/video-campaigns.md)
-- [Shopping Campaigns](07-google-ads/shopping-campaigns.md)
-- [Performance Max](07-google-ads/performance-max.md)
-- [Keywords](07-google-ads/keywords.md)
-- [Match Types](07-google-ads/match-types.md)
-- [Negative Keywords](07-google-ads/negative-keywords.md)
-- [Ad Copy](07-google-ads/ad-copy.md)
-- [Conversion Tracking](07-google-ads/conversion-tracking.md)
-- [Remarketing](07-google-ads/remarketing.md)
-- [Bidding](07-google-ads/bidding.md)
-- [Campaign Optimization](07-google-ads/campaign-optimization.md)
-- [ROAS](07-google-ads/roas.md)
-- [CPA](07-google-ads/cpa.md)
-
-📂 **Topics:** `07-google-ads/`
-
----
-
-## 🔵 PHASE 08 — META ADS
-
-Learn Facebook and Instagram advertising.
-
-### Core Areas
-
-- [Meta Ads Fundamentals](08-meta-ads/meta-ads-fundamentals.md)
-- [Campaign Structure](08-meta-ads/campaign-structure.md)
-- [Audience Research](08-meta-ads/audience-research.md)
-- [Custom Audiences](08-meta-ads/custom-audiences.md)
-- [Lookalike Audiences](08-meta-ads/lookalike-audiences.md)
-- [Meta Pixel](08-meta-ads/meta-pixel.md)
-- [Conversions API](08-meta-ads/conversions-api.md)
-- [Lead Generation](08-meta-ads/lead-generation.md)
-- [Conversion Campaigns](08-meta-ads/conversion-campaigns.md)
-- [Retargeting](08-meta-ads/retargeting.md)
-- [Creative Testing](08-meta-ads/creative-testing.md)
-- [Budget Optimization](08-meta-ads/budget-optimization.md)
-- [Campaign Reporting](08-meta-ads/campaign-reporting.md)
-
-📂 **Topics:** `08-meta-ads/`
-
----
-
-## 🟣 PHASE 09 — EMAIL MARKETING & LEAD GENERATION
-
-Learn how to capture, nurture and convert leads.
-
-### Core Areas
-
-- [Email Marketing Fundamentals](09-email-lead-generation/email-marketing-fundamentals.md)
-- [Lead Magnets](09-email-lead-generation/lead-magnets.md)
-- [Email Lists](09-email-lead-generation/email-lists.md)
-- [Segmentation](09-email-lead-generation/segmentation.md)
-- [Welcome Sequences](09-email-lead-generation/welcome-sequences.md)
-- [Newsletters](09-email-lead-generation/newsletters.md)
-- [Email Funnels](09-email-lead-generation/email-funnels.md)
-- [Lead Nurturing](09-email-lead-generation/lead-nurturing.md)
-- [Email Automation](09-email-lead-generation/email-automation.md)
-- [A/B Testing](09-email-lead-generation/ab-testing.md)
-- [Lead Qualification](09-email-lead-generation/lead-qualification.md)
-- [Follow-Up Systems](09-email-lead-generation/follow-up-systems.md)
-
-📂 **Topics:** `09-email-lead-generation/`
-
----
-
-## 🟠 PHASE 10 — ANALYTICS & TRACKING
-
-Learn how to measure marketing performance using real data.
-
-### Core Areas
-
-- [Google Analytics 4](10-analytics-tracking/google-analytics-4.md)
-- [Google Search Console](10-analytics-tracking/google-search-console.md)
-- [Google Tag Manager](10-analytics-tracking/google-tag-manager.md)
-- [UTM Parameters](10-analytics-tracking/utm-parameters.md)
-- [Events](10-analytics-tracking/events.md)
-- [Conversions](10-analytics-tracking/conversions.md)
-- [Attribution](10-analytics-tracking/attribution.md)
-- [Funnels](10-analytics-tracking/funnels.md)
-- [KPI Tracking](10-analytics-tracking/kpi-tracking.md)
-- [Marketing Dashboards](10-analytics-tracking/marketing-dashboards.md)
-- [Looker Studio](10-analytics-tracking/looker-studio.md)
-- [Marketing Reports](10-analytics-tracking/marketing-reports.md)
-
-📂 **Topics:** `10-analytics-tracking/`
-
----
-
-## 🔴 PHASE 11 — CRO & LANDING PAGES
-
-Learn how to turn website visitors into leads and customers.
-
-### Core Areas
-
-- [Landing Page Strategy](11-cro-landing-pages/landing-page-strategy.md)
-- [Conversion Funnels](11-cro-landing-pages/conversion-funnels.md)
-- [Above-the-Fold Optimization](11-cro-landing-pages/above-the-fold-optimization.md)
-- [CTA Optimization](11-cro-landing-pages/cta-optimization.md)
-- [Forms](11-cro-landing-pages/forms.md)
-- [Social Proof](11-cro-landing-pages/social-proof.md)
-- [Trust Signals](11-cro-landing-pages/trust-signals.md)
-- [User Experience](11-cro-landing-pages/user-experience.md)
-- [Heatmaps](11-cro-landing-pages/heatmaps.md)
-- [Session Recordings](11-cro-landing-pages/session-recordings.md)
-- [A/B Testing](11-cro-landing-pages/ab-testing.md)
-- [Conversion Rate Optimization](11-cro-landing-pages/conversion-rate-optimization.md)
-
-📂 **Topics:** `11-cro-landing-pages/`
-
----
-
-## 🟡 PHASE 12 — CRM & MARKETING AUTOMATION
-
-Learn how businesses manage leads and automate repetitive marketing tasks.
-
-### Core Areas
-
-- [CRM Fundamentals](12-crm-automation/crm-fundamentals.md)
-- [Lead Management](12-crm-automation/lead-management.md)
-- [Contact Management](12-crm-automation/contact-management.md)
-- [Sales Pipelines](12-crm-automation/sales-pipelines.md)
-- [Lead Qualification](12-crm-automation/lead-qualification.md)
-- [Follow-Up](12-crm-automation/follow-up.md)
-- [Workflow Automation](12-crm-automation/workflow-automation.md)
-- [Email Automation](12-crm-automation/email-automation.md)
-- [Webhooks](12-crm-automation/webhooks.md)
-- [APIs](12-crm-automation/apis.md)
-- [Data Integration](12-crm-automation/data-integration.md)
-- [Reporting Automation](12-crm-automation/reporting-automation.md)
-
-📂 **Topics:** `12-crm-automation/`
-
----
-
-## 🟢 PHASE 13 — AI FOR DIGITAL MARKETING
-
-Use AI to improve research, content, analysis and productivity.
-
-### Core Areas
-
-- [AI Marketing Fundamentals](13-ai-digital-marketing/ai-marketing-fundamentals.md)
-- [Prompt Engineering](13-ai-digital-marketing/prompt-engineering.md)
-- [AI Content Creation](13-ai-digital-marketing/ai-content-creation.md)
-- [AI SEO](13-ai-digital-marketing/ai-seo.md)
-- [AI Copywriting](13-ai-digital-marketing/ai-copywriting.md)
-- [AI Research](13-ai-digital-marketing/ai-research.md)
-- [AI Analytics](13-ai-digital-marketing/ai-analytics.md)
-- [AI Ad Optimization](13-ai-digital-marketing/ai-ad-optimization.md)
-- [AI Customer Research](13-ai-digital-marketing/ai-customer-research.md)
-- [AI Automation](13-ai-digital-marketing/ai-automation.md)
-- [AI Marketing Assistants](13-ai-digital-marketing/ai-marketing-assistants.md)
-
-📂 **Topics:** `13-ai-digital-marketing/`
-
----
-
-## 🔵 PHASE 14 — AI AGENTS & ADVANCED AUTOMATION
-
-Move from AI tools to intelligent marketing systems.
-
-### Core Areas
-
-- [AI Agents](14-ai-agents-automation/ai-agents.md)
-- [Agent Workflows](14-ai-agents-automation/agent-workflows.md)
-- [Tool Calling](14-ai-agents-automation/tool-calling.md)
-- [APIs](14-ai-agents-automation/apis.md)
-- [Webhooks](14-ai-agents-automation/webhooks.md)
-- [RAG](14-ai-agents-automation/rag.md)
-- [Knowledge Bases](14-ai-agents-automation/knowledge-bases.md)
-- [AI Chatbots](14-ai-agents-automation/ai-chatbots.md)
-- [Lead Qualification](14-ai-agents-automation/lead-qualification.md)
-- [CRM Integration](14-ai-agents-automation/crm-integration.md)
-- [Human Approval](14-ai-agents-automation/human-approval.md)
-- [Workflow Monitoring](14-ai-agents-automation/workflow-monitoring.md)
-
-📂 **Topics:** `14-ai-agents-automation/`
-
----
-
-## 🟣 PHASE 15 — WORDPRESS & DIGITAL MARKETING
-
-Learn how to combine websites with marketing.
-
-### Core Areas
-
-- [WordPress](15-wordpress-marketing/wordpress.md)
-- [Elementor](15-wordpress-marketing/elementor.md)
-- [Website Structure](15-wordpress-marketing/website-structure.md)
-- [Landing Pages](15-wordpress-marketing/landing-pages.md)
-- [Website SEO](15-wordpress-marketing/website-seo.md)
-- [Local SEO](15-wordpress-marketing/local-seo.md)
-- [Lead Forms](15-wordpress-marketing/lead-forms.md)
-- [WooCommerce](15-wordpress-marketing/woocommerce.md)
-- [Conversion Optimization](15-wordpress-marketing/conversion-optimization.md)
-- [Analytics Integration](15-wordpress-marketing/analytics-integration.md)
-- [Website Maintenance](15-wordpress-marketing/website-maintenance.md)
-
-📂 **Topics:** `15-wordpress-marketing/`
-
----
-
-## 🟠 PHASE 16 — E-COMMERCE MARKETING
-
-Learn marketing systems for online stores.
-
-### Core Areas
-
-- [E-commerce Fundamentals](16-ecommerce-marketing/ecommerce-fundamentals.md)
-- [Product Research](16-ecommerce-marketing/product-research.md)
-- [Product Pages](16-ecommerce-marketing/product-pages.md)
-- [SEO](16-ecommerce-marketing/seo.md)
-- [Google Shopping](16-ecommerce-marketing/google-shopping.md)
-- [Merchant Center](16-ecommerce-marketing/merchant-center.md)
-- [Meta Ads](16-ecommerce-marketing/meta-ads.md)
-- [Email Marketing](16-ecommerce-marketing/email-marketing.md)
-- [Retargeting](16-ecommerce-marketing/retargeting.md)
-- [Abandoned Cart](16-ecommerce-marketing/abandoned-cart.md)
-- [Customer Retention](16-ecommerce-marketing/customer-retention.md)
-- [Analytics](16-ecommerce-marketing/analytics.md)
-
-📂 **Topics:** `16-ecommerce-marketing/`
-
----
-
-## 🔴 PHASE 17 — PERSONAL BRANDING
-
-Build authority and attract opportunities through your personal brand.
-
-### Core Areas
-
-- [Personal Brand Strategy](17-personal-branding/personal-brand-strategy.md)
-- [Positioning](17-personal-branding/positioning.md)
-- [LinkedIn Optimization](17-personal-branding/linkedin-optimization.md)
-- [Instagram Branding](17-personal-branding/instagram-branding.md)
-- [Content Strategy](17-personal-branding/content-strategy.md)
-- [Authority Building](17-personal-branding/authority-building.md)
-- [Networking](17-personal-branding/networking.md)
-- [Thought Leadership](17-personal-branding/thought-leadership.md)
-- [Portfolio](17-personal-branding/portfolio.md)
-- [Case Studies](17-personal-branding/case-studies.md)
-
-📂 **Topics:** `17-personal-branding/`
-
----
-
-## 🟡 PHASE 18 — FREELANCING
-
-Turn your marketing skills into freelance services.
-
-### Core Areas
-
-- [Niche Selection](18-freelancing/niche-selection.md)
-- [Service Selection](18-freelancing/service-selection.md)
-- [Portfolio Building](18-freelancing/portfolio-building.md)
-- [Fiverr](18-freelancing/fiverr.md)
-- [Upwork](18-freelancing/upwork.md)
-- [Client Acquisition](18-freelancing/client-acquisition.md)
-- [Cold Outreach](18-freelancing/cold-outreach.md)
-- [Proposal Writing](18-freelancing/proposal-writing.md)
-- [Discovery Calls](18-freelancing/discovery-calls.md)
-- [Pricing](18-freelancing/pricing.md)
-- [Client Communication](18-freelancing/client-communication.md)
-- [Client Onboarding](18-freelancing/client-onboarding.md)
-- [Delivery](18-freelancing/delivery.md)
-- [Reporting](18-freelancing/reporting.md)
-- [Retainers](18-freelancing/retainers.md)
-
-📂 **Topics:** `18-freelancing/`
-
----
-
-## 🟢 PHASE 19 — CLIENT ACQUISITION
-
-Learn how to consistently find potential clients.
-
-### Core Areas
-
-- [Prospect Research](19-client-acquisition/prospect-research.md)
-- [LinkedIn Prospecting](19-client-acquisition/linkedin-prospecting.md)
-- [Local Business Research](19-client-acquisition/local-business-research.md)
-- [Cold Email](19-client-acquisition/cold-email.md)
-- [Social Outreach](19-client-acquisition/social-outreach.md)
-- [Lead Lists](19-client-acquisition/lead-lists.md)
-- [Personalized Outreach](19-client-acquisition/personalized-outreach.md)
-- [Discovery Calls](19-client-acquisition/discovery-calls.md)
-- [Proposals](19-client-acquisition/proposals.md)
-- [Follow-Up](19-client-acquisition/follow-up.md)
-- [Referral Systems](19-client-acquisition/referral-systems.md)
-
-📂 **Topics:** `19-client-acquisition/`
-
----
-
-## 🔵 PHASE 20 — DIGITAL PRODUCT MARKETING
-
-Learn how to create and market digital products.
-
-### Products
-
-- [E-books](20-digital-products/e-books.md)
-- [Study Notes](20-digital-products/study-notes.md)
-- [Templates](20-digital-products/templates.md)
-- [Checklists](20-digital-products/checklists.md)
-- [Prompt Packs](20-digital-products/prompt-packs.md)
-- [Courses](20-digital-products/courses.md)
-- [Digital Guides](20-digital-products/digital-guides.md)
-
-### Marketing
-
-- [Website](20-digital-products/website.md)
-- [SEO](20-digital-products/seo.md)
-- [Social Media](20-digital-products/social-media.md)
-- [Email](20-digital-products/email.md)
-- [YouTube](20-digital-products/youtube.md)
-- [Content Marketing](20-digital-products/content-marketing.md)
-- [Lead Magnets](20-digital-products/lead-magnets.md)
-- [Funnels](20-digital-products/funnels.md)
-- [Affiliate Marketing](20-digital-products/affiliate-marketing.md)
-
-📂 **Topics:** `20-digital-products/`
-
----
-
-## 🏆 PHASE 21 — REAL-WORLD PROJECTS
-
-Build practical projects instead of only watching tutorials.
-
-### Portfolio Projects
-
-- [SEO Audit Project](21-real-world-projects/seo-audit-project.md)
-- [Keyword Research Project](21-real-world-projects/keyword-research-project.md)
-- [Local SEO Project](21-real-world-projects/local-seo-project.md)
-- [Content Marketing Project](21-real-world-projects/content-marketing-project.md)
-- [Social Media Campaign](21-real-world-projects/social-media-campaign.md)
-- [Google Ads Campaign Simulation](21-real-world-projects/google-ads-campaign-simulation.md)
-- [Meta Ads Campaign Simulation](21-real-world-projects/meta-ads-campaign-simulation.md)
-- [Landing Page Project](21-real-world-projects/landing-page-project.md)
-- [CRO Audit](21-real-world-projects/cro-audit.md)
-- [GA4 Analytics Dashboard](21-real-world-projects/ga4-analytics-dashboard.md)
-- [Looker Studio Dashboard](21-real-world-projects/looker-studio-dashboard.md)
-- [Email Automation](21-real-world-projects/email-automation.md)
-- [Lead Generation System](21-real-world-projects/lead-generation-system.md)
-- [CRM Workflow](21-real-world-projects/crm-workflow.md)
-- [AI Marketing Assistant](21-real-world-projects/ai-marketing-assistant.md)
-- [AI Chatbot](21-real-world-projects/ai-chatbot.md)
-- [Marketing Automation System](21-real-world-projects/marketing-automation-system.md)
-- [Complete Client Simulation](21-real-world-projects/complete-client-simulation.md)
-
-📂 **Projects:** `21-real-world-projects/`
-
----
-
-# 🔄 REAL DIGITAL MARKETING WORKFLOW
-
-```text
-BUSINESS
-   ↓
-MARKET RESEARCH
-   ↓
-AUDIENCE RESEARCH
-   ↓
-COMPETITOR ANALYSIS
-   ↓
-MARKETING STRATEGY
-   ↓
-OFFER
-   ↓
-CONTENT
-   ↓
-WEBSITE / LANDING PAGE
-   ↓
-SEO + SOCIAL MEDIA
-   ↓
-GOOGLE ADS + META ADS
-   ↓
-LEAD GENERATION
-   ↓
-CRM
-   ↓
-EMAIL / FOLLOW-UP
-   ↓
-CONVERSION
-   ↓
-ANALYTICS
-   ↓
-REPORTING
-   ↓
-OPTIMIZATION
-   ↓
-AUTOMATION
-   ↓
-AI
-   ↓
-SCALE
+**Learning note:** These materials provide a practical curriculum foundation, not an accredited course, guarantee of search position or proof of client outcomes. Google, Meta and other platform behavior can evolve.

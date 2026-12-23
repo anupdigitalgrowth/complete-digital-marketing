@@ -1,0 +1,3 @@
+keyword,intent,cluster,target_page,source,search_volume_estimate,business_relevance,priority,notes
+what is vlan,Informational,VLAN basics,/guides/vlan,Simulated,,High,High,Validate actual search results
+ccna course fees,Commercial,CCNA training,/courses/ccna,Simulated,,High,High,Verify current fees before publication

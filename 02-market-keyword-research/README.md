@@ -1,0 +1,69 @@
+# Market Research & Keyword Research
+
+[Course home](../README.md) · [120-day roadmap](../roadmap/120-day-study-plan.md)
+
+**Phase 02 of 21** · Foundations
+
+## Learning objective
+
+Find audience needs and map relevant search intent to content.
+
+## Core concepts
+
+1. Start with interviews, survey responses, existing queries, competitor pages and public reviews; document sources and dates rather than inventing preferences.
+2. Classify intent as informational, navigational, commercial investigation or transactional. Inspect actual search results because intent can be mixed.
+3. Group keywords by shared intent and destination page. Do not create near-duplicate pages for minor keyword variations.
+4. Compare competitors by audience, page type, promise, proof, gaps and distribution; do not copy their text.
+5. Search volume and difficulty from third-party tools are estimates. Prioritize relevance, conversion potential and achievable content quality.
+
+## Worked example
+
+'what is VLAN' suggests a tutorial; 'CCNA course fees' may need a course page with transparent fees. Validate using actual results.
+
+## Implementation lab
+
+Build a 25-keyword map for a fictional networking course: collect phrases, inspect results, classify intent, group clusters, and assign each cluster to a distinct page.
+
+### Deliverable
+
+Keyword spreadsheet with source, intent, cluster, page, priority and proposed next step.
+
+### Review checklist
+
+- [ ] Inputs and assumptions are documented, including data source and date.
+- [ ] The deliverable addresses the learning objective and includes actionable next steps.
+- [ ] Real results are distinguished from hypothetical or synthetic examples.
+- [ ] Claims are fact-checked and shared artifacts contain no secrets or sensitive customer data.
+
+## Knowledge check
+
+**Question:** Why is search volume alone insufficient?
+
+**Answer:** High-volume terms may target the wrong problem; intent, business value and competition affect usefulness.
+
+## Extended study topics
+
+- Market Research
+- Audience Research
+- Search Intent
+- Keyword Research
+- Keyword Clustering
+- Competitor Research
+- Content Gap Analysis
+- Search Demand
+- Commercial Intent
+- Customer Pain Points
+
+Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+
+## Resources
+
+- [Google Search Central SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+- [Verified official learning links](../resources/official-learning-links.md)
+- [Practical templates](../templates/README.md)
+
+---
+
+[Previous: Digital Marketing Foundations](../01-digital-marketing-foundations/README.md) · [Next: Search Engine Optimization (SEO)](../03-seo/README.md)
+
+Maintained by [Anup Kumar Singh](https://github.com/anupdigitalgrowth) · [Portfolio website](https://anupdigitalgrowth.github.io/Portfolio/)

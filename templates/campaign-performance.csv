@@ -1,0 +1,3 @@
+period,channel,data_status,currency,spend,impressions,clicks,leads,customers,attributed_revenue
+Example month,Search,SIMULATED,INR,5000,20000,500,25,5,15000
+Example month,Social,SIMULATED,INR,2000,20000,200,20,2,6000
