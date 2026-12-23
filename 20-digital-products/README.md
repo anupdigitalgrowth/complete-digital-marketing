@@ -41,26 +41,26 @@ Product brief, launch plan, sample preview and KPI plan.
 
 **Answer:** Accurate contents, format, delivery, price, terms and support expectations.
 
-## Extended study topics
+## Separate topic notes (16)
 
-- E-books
-- Study Notes
-- Templates
-- Checklists
-- Prompt Packs
-- Courses
-- Digital Guides
-- Website
-- SEO
-- Social Media
-- Email
-- YouTube
-- Content Marketing
-- Lead Magnets
-- Funnels
-- Affiliate Marketing
+1. [E-books](e-books.md)
+2. [Study Notes](study-notes.md)
+3. [Templates](templates.md)
+4. [Checklists](checklists.md)
+5. [Prompt Packs](prompt-packs.md)
+6. [Courses](courses.md)
+7. [Digital Guides](digital-guides.md)
+8. [Website](website.md)
+9. [SEO](seo.md)
+10. [Social Media](social-media.md)
+11. [Email](email.md)
+12. [YouTube](youtube.md)
+13. [Content Marketing](content-marketing.md)
+14. [Lead Magnets](lead-magnets.md)
+15. [Funnels](funnels.md)
+16. [Affiliate Marketing](affiliate-marketing.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

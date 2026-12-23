@@ -41,22 +41,22 @@ Measurement plan, UTM taxonomy, QA checklist, dashboard and interpretation.
 
 **Answer:** Clicks report actions on a source; sessions depend on site measurement, timing and other conditions.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- Google Analytics 4
-- Google Search Console
-- Google Tag Manager
-- UTM Parameters
-- Events
-- Conversions
-- Attribution
-- Funnels
-- KPI Tracking
-- Marketing Dashboards
-- Looker Studio
-- Marketing Reports
+1. [Google Analytics 4](google-analytics-4.md)
+2. [Google Search Console](google-search-console.md)
+3. [Google Tag Manager](google-tag-manager.md)
+4. [UTM Parameters](utm-parameters.md)
+5. [Events](events.md)
+6. [Conversions](conversions.md)
+7. [Attribution](attribution.md)
+8. [Funnels](funnels.md)
+9. [KPI Tracking](kpi-tracking.md)
+10. [Marketing Dashboards](marketing-dashboards.md)
+11. [Looker Studio](looker-studio.md)
+12. [Marketing Reports](marketing-reports.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

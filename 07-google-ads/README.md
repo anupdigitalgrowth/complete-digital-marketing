@@ -41,28 +41,26 @@ Campaign plan and simulated metrics, with assumptions clearly labeled.
 
 **Answer:** They exclude unwanted eligible searches and can help limit irrelevant spend.
 
-## Extended study topics
+## Separate topic notes (16)
 
-- Google Ads Fundamentals
-- Search Campaigns
-- Display Campaigns
-- Video Campaigns
-- Shopping Campaigns
-- Performance Max
-- Keywords
-- Match Types
-- Negative Keywords
-- Ad Copy
-- Conversion Tracking
-- Remarketing
-- Bidding
-- Campaign Optimization
-- ROAS
-- CPA
+1. [Google Ads Fundamentals](google-ads-fundamentals.md)
+2. [Search Campaigns](search-campaigns.md)
+3. [Display Campaigns](display-campaigns.md)
+4. [Video Campaigns](video-campaigns.md)
+5. [Shopping Campaigns](shopping-campaigns.md)
+6. [Performance Max](performance-max.md)
+7. [Keywords](keywords.md)
+8. [Match Types](match-types.md)
+9. [Negative Keywords](negative-keywords.md)
+10. [Ad Copy](ad-copy.md)
+11. [Conversion Tracking](conversion-tracking.md)
+12. [Remarketing](remarketing.md)
+13. [Bidding](bidding.md)
+14. [Campaign Optimization](campaign-optimization.md)
+15. [ROAS](roas.md)
+16. [CPA](cpa.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
-
-**Simulation only:** no ad account, payment method or ad spend is needed for the exercise.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

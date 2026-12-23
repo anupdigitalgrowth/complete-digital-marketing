@@ -41,30 +41,25 @@ One-page marketing brief, persona, funnel map and KPI baseline.
 
 **Answer:** The goal defines an outcome; the KPI is the measurable indicator used to track progress.
 
-## Extended study topics
+## Separate topic notes (15)
 
-- Digital Marketing Fundamentals
-- Marketing Funnel
-- Customer Journey
-- Buyer Persona
-- Target Audience
-- Market Research
-- Competitor Analysis
-- Branding
-- Marketing Objectives
-- Offers
-- Calls-to-Action
-- Lead Generation
-- Customer Acquisition
-- Customer Retention
-- Marketing KPIs
+1. [Digital Marketing Fundamentals](digital-marketing-fundamentals.md)
+2. [Marketing Funnel](marketing-funnel.md)
+3. [Customer Journey](customer-journey.md)
+4. [Buyer Persona](buyer-persona.md)
+5. [Target Audience](target-audience.md)
+6. [Market Research](market-research.md)
+7. [Competitor Analysis](competitor-analysis.md)
+8. [Branding](branding.md)
+9. [Marketing Objectives](marketing-objectives.md)
+10. [Offers](offers.md)
+11. [Calls-to-Action](calls-to-action.md)
+12. [Lead Generation](lead-generation.md)
+13. [Customer Acquisition](customer-acquisition.md)
+14. [Customer Retention](customer-retention.md)
+15. [Marketing KPIs](marketing-kpis.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
-
-### Foundational lessons
-- [Digital Marketing Fundamentals](digital-marketing-fundamentals.md)
-- [Marketing Funnel](marketing-funnel.md) (existing extended lesson)
-- [Customer Journey](customer-journey.md)
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

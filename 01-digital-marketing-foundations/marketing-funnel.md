@@ -290,3 +290,13 @@ Later you will learn:
 ---
 
 > ✅ Reply **"NEXT"** when you're ready for **Topic 3: Customer Journey**.
+
+## Advanced funnel measurement lab
+
+Define the eligible population and stage events before comparing progression. For a fictional cohort of 100 visitors, 40 form starts and 10 accepted submissions: visit-to-start rate is 40%, start-to-submission rate is 25%, and visit-to-submission rate is 10%. This scenario is synthetic, not a client result. If leads are deduplicated or cohorts differ, explain the counting rule.
+
+Review whether drop-off reflects relevance, usability, a broken form or an intentionally selective qualification process. Formulate a hypothesis; test one relevant change while monitoring lead quality. A funnel can simplify non-linear behavior and is not a causal explanation.
+
+[All 268 topics](../topic-index.md) · [Phase overview](README.md)
+
+[Previous: Digital Marketing Fundamentals](digital-marketing-fundamentals.md) · [Next: Customer Journey](customer-journey.md)

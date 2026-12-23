@@ -41,22 +41,22 @@ Landing-page brief, wireframe, CRO backlog and experiment design.
 
 **Answer:** More completions may not produce more useful leads if quality falls.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- Landing Page Strategy
-- Conversion Funnels
-- Above-the-Fold Optimization
-- CTA Optimization
-- Forms
-- Social Proof
-- Trust Signals
-- User Experience
-- Heatmaps
-- Session Recordings
-- A/B Testing
-- Conversion Rate Optimization
+1. [Landing Page Strategy](landing-page-strategy.md)
+2. [Conversion Funnels](conversion-funnels.md)
+3. [Above-the-Fold Optimization](above-the-fold-optimization.md)
+4. [CTA Optimization](cta-optimization.md)
+5. [Forms](forms.md)
+6. [Social Proof](social-proof.md)
+7. [Trust Signals](trust-signals.md)
+8. [User Experience](user-experience.md)
+9. [Heatmaps](heatmaps.md)
+10. [Session Recordings](session-recordings.md)
+11. [A/B Testing](ab-testing.md)
+12. [Conversion Rate Optimization](conversion-rate-optimization.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

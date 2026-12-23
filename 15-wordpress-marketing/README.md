@@ -41,21 +41,21 @@ Screenshots, page map, SEO checklist and launch/maintenance plan.
 
 **Answer:** It permits testing changes before affecting a live site.
 
-## Extended study topics
+## Separate topic notes (11)
 
-- WordPress
-- Elementor
-- Website Structure
-- Landing Pages
-- Website SEO
-- Local SEO
-- Lead Forms
-- WooCommerce
-- Conversion Optimization
-- Analytics Integration
-- Website Maintenance
+1. [WordPress](wordpress.md)
+2. [Elementor](elementor.md)
+3. [Website Structure](website-structure.md)
+4. [Landing Pages](landing-pages.md)
+5. [Website SEO](website-seo.md)
+6. [Local SEO](local-seo.md)
+7. [Lead Forms](lead-forms.md)
+8. [WooCommerce](woocommerce.md)
+9. [Conversion Optimization](conversion-optimization.md)
+10. [Analytics Integration](analytics-integration.md)
+11. [Website Maintenance](website-maintenance.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

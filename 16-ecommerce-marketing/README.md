@@ -41,22 +41,22 @@ Store audit, product-page template, campaign plan and profitability assumptions.
 
 **Answer:** Revenue does not account for product, fulfillment, fees, returns and other costs.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- E-commerce Fundamentals
-- Product Research
-- Product Pages
-- SEO
-- Google Shopping
-- Merchant Center
-- Meta Ads
-- Email Marketing
-- Retargeting
-- Abandoned Cart
-- Customer Retention
-- Analytics
+1. [E-commerce Fundamentals](ecommerce-fundamentals.md)
+2. [Product Research](product-research.md)
+3. [Product Pages](product-pages.md)
+4. [SEO](seo.md)
+5. [Google Shopping](google-shopping.md)
+6. [Merchant Center](merchant-center.md)
+7. [Meta Ads](meta-ads.md)
+8. [Email Marketing](email-marketing.md)
+9. [Retargeting](retargeting.md)
+10. [Abandoned Cart](abandoned-cart.md)
+11. [Customer Retention](customer-retention.md)
+12. [Analytics](analytics.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

@@ -33,3 +33,15 @@ A fictional training provider wants more trial class inquiries. Create a beginne
 Create a one-page brief with audience, problem, offer, channel, CTA, KPI, assumptions, and measurement period. Use the [marketing brief template](../templates/marketing-brief.md).
 
 Next: [Marketing Funnel](marketing-funnel.md) and [Customer Journey](customer-journey.md).
+
+## Further practice and advanced application
+
+Compare acquisition channels using first-party evidence. For a fictional ₹5,000 advertising campaign with 25 leads and five customers, modeled CPL is ₹200 and modeled ad cost per customer is ₹1,000. A real customer acquisition cost can include more than advertising expense. Decide which metric answers the objective and record the denominator, date and data source.
+
+**Implementation checklist:** Define target customer, baseline, offer, channel, approved budget, measurement and review owner. Explain which trade-offs affect the channel selection.
+
+**Interview:** What distinguishes digital marketing from promotion? Marketing includes understanding the customer, designing the offer, distribution, measurement and retention, while promotion is one component.
+
+[All 268 topics](../topic-index.md) · [Phase overview](README.md)
+
+[Phase overview](README.md) · [Next: Marketing Funnel](marketing-funnel.md)

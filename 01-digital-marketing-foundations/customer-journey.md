@@ -28,3 +28,13 @@ For a fictional CCNA learner, map the journey from discovering course requiremen
 **Interview check:** How is the journey different from the funnel? A journey models experiences and touchpoints; a funnel measures progression between defined stages.
 
 Return to [Phase 01](README.md).
+
+## Advanced journey mapping lab
+
+Document touchpoints separately from internal business processes. A fictional learner may discover a guide, compare alternatives, ask questions on social media, leave and revisit the course page before booking a trial. Record both the actual evidence and inferred motivations; validate with authorized feedback.
+
+Build a service blueprint: customer action, visible touchpoint, supporting internal action, potential failure, owner and success metric. For example, a confirmed inquiry needs a reliable back-end handoff rather than merely a visible success message. Monitor the time to useful response and the quality of resolved questions.
+
+[All 268 topics](../topic-index.md) · [Phase overview](README.md)
+
+[Previous: Marketing Funnel](marketing-funnel.md) · [Next: Buyer Persona](buyer-persona.md)

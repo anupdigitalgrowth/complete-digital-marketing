@@ -41,22 +41,22 @@ SEO audit sheet, prioritized backlog, proposed metadata and before/after evidenc
 
 **Answer:** No. It helps discovery; crawlability and indexability also do not guarantee inclusion or ranking.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- SEO Fundamentals
-- On-Page SEO
-- Technical SEO
-- Off-Page SEO
-- Local SEO
-- Keyword Optimization
-- Internal Linking
-- Content Optimization
-- Structured Data
-- SEO Audits
-- Google Search Console
-- SEO Reporting
+1. [SEO Fundamentals](seo-fundamentals.md)
+2. [On-Page SEO](on-page-seo.md)
+3. [Technical SEO](technical-seo.md)
+4. [Off-Page SEO](off-page-seo.md)
+5. [Local SEO](local-seo.md)
+6. [Keyword Optimization](keyword-optimization.md)
+7. [Internal Linking](internal-linking.md)
+8. [Content Optimization](content-optimization.md)
+9. [Structured Data](structured-data.md)
+10. [SEO Audits](seo-audits.md)
+11. [Google Search Console](google-search-console.md)
+12. [SEO Reporting](seo-reporting.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

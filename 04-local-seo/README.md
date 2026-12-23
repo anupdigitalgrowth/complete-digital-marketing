@@ -41,20 +41,20 @@ Local SEO audit, 30-day correction plan and reporting template.
 
 **Answer:** If they are not part of the real business name, that can misrepresent the listing.
 
-## Extended study topics
+## Separate topic notes (10)
 
-- Google Business Profile
-- Google Maps
-- Local Keywords
-- Local Landing Pages
-- Reviews
-- Citations
-- Local Content
-- NAP Consistency
-- Local Competitor Analysis
-- Local SEO Reporting
+1. [Google Business Profile](google-business-profile.md)
+2. [Google Maps](google-maps.md)
+3. [Local Keywords](local-keywords.md)
+4. [Local Landing Pages](local-landing-pages.md)
+5. [Reviews](reviews.md)
+6. [Citations](citations.md)
+7. [Local Content](local-content.md)
+8. [NAP Consistency](nap-consistency.md)
+9. [Local Competitor Analysis](local-competitor-analysis.md)
+10. [Local SEO Reporting](local-seo-reporting.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

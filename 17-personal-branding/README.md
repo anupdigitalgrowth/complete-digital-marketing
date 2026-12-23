@@ -41,20 +41,20 @@ Profile checklist, three posts, one project case study.
 
 **Answer:** Document reproducible research, practice deliverables and limitations honestly.
 
-## Extended study topics
+## Separate topic notes (10)
 
-- Personal Brand Strategy
-- Positioning
-- LinkedIn Optimization
-- Instagram Branding
-- Content Strategy
-- Authority Building
-- Networking
-- Thought Leadership
-- Portfolio
-- Case Studies
+1. [Personal Brand Strategy](personal-brand-strategy.md)
+2. [Positioning](positioning.md)
+3. [LinkedIn Optimization](linkedin-optimization.md)
+4. [Instagram Branding](instagram-branding.md)
+5. [Content Strategy](content-strategy.md)
+6. [Authority Building](authority-building.md)
+7. [Networking](networking.md)
+8. [Thought Leadership](thought-leadership.md)
+9. [Portfolio](portfolio.md)
+10. [Case Studies](case-studies.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

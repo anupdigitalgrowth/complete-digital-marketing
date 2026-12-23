@@ -41,20 +41,20 @@ Keyword spreadsheet with source, intent, cluster, page, priority and proposed ne
 
 **Answer:** High-volume terms may target the wrong problem; intent, business value and competition affect usefulness.
 
-## Extended study topics
+## Separate topic notes (10)
 
-- Market Research
-- Audience Research
-- Search Intent
-- Keyword Research
-- Keyword Clustering
-- Competitor Research
-- Content Gap Analysis
-- Search Demand
-- Commercial Intent
-- Customer Pain Points
+1. [Market Research](market-research.md)
+2. [Audience Research](audience-research.md)
+3. [Search Intent](search-intent.md)
+4. [Keyword Research](keyword-research.md)
+5. [Keyword Clustering](keyword-clustering.md)
+6. [Competitor Research](competitor-research.md)
+7. [Content Gap Analysis](content-gap-analysis.md)
+8. [Search Demand](search-demand.md)
+9. [Commercial Intent](commercial-intent.md)
+10. [Customer Pain Points](customer-pain-points.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

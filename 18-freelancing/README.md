@@ -41,25 +41,25 @@ Service package, proposal, onboarding and handover checklist.
 
 **Answer:** Problem, scope, deliverables, timeline, price, assumptions, exclusions and approval.
 
-## Extended study topics
+## Separate topic notes (15)
 
-- Niche Selection
-- Service Selection
-- Portfolio Building
-- Fiverr
-- Upwork
-- Client Acquisition
-- Cold Outreach
-- Proposal Writing
-- Discovery Calls
-- Pricing
-- Client Communication
-- Client Onboarding
-- Delivery
-- Reporting
-- Retainers
+1. [Niche Selection](niche-selection.md)
+2. [Service Selection](service-selection.md)
+3. [Portfolio Building](portfolio-building.md)
+4. [Fiverr](fiverr.md)
+5. [Upwork](upwork.md)
+6. [Client Acquisition](client-acquisition.md)
+7. [Cold Outreach](cold-outreach.md)
+8. [Proposal Writing](proposal-writing.md)
+9. [Discovery Calls](discovery-calls.md)
+10. [Pricing](pricing.md)
+11. [Client Communication](client-communication.md)
+12. [Client Onboarding](client-onboarding.md)
+13. [Delivery](delivery.md)
+14. [Reporting](reporting.md)
+15. [Retainers](retainers.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

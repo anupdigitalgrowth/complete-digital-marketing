@@ -41,22 +41,22 @@ Signup brief, sequence, segmentation map and test plan.
 
 **Answer:** Email client privacy and caching may inflate or obscure measured opens.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- Email Marketing Fundamentals
-- Lead Magnets
-- Email Lists
-- Segmentation
-- Welcome Sequences
-- Newsletters
-- Email Funnels
-- Lead Nurturing
-- Email Automation
-- A/B Testing
-- Lead Qualification
-- Follow-Up Systems
+1. [Email Marketing Fundamentals](email-marketing-fundamentals.md)
+2. [Lead Magnets](lead-magnets.md)
+3. [Email Lists](email-lists.md)
+4. [Segmentation](segmentation.md)
+5. [Welcome Sequences](welcome-sequences.md)
+6. [Newsletters](newsletters.md)
+7. [Email Funnels](email-funnels.md)
+8. [Lead Nurturing](lead-nurturing.md)
+9. [Email Automation](email-automation.md)
+10. [A/B Testing](ab-testing.md)
+11. [Lead Qualification](lead-qualification.md)
+12. [Follow-Up Systems](follow-up-systems.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

@@ -41,21 +41,21 @@ Content brief, article, repurposing plan and editorial checklist.
 
 **Answer:** It describes a clear, realistic next action aligned to the reader's intent.
 
-## Extended study topics
+## Separate topic notes (11)
 
-- Content Strategy
-- Content Research
-- Blogging
-- Articles
-- Case Studies
-- E-books
-- Lead Magnets
-- Content Distribution
-- Content Repurposing
-- Storytelling
-- Copywriting
+1. [Content Strategy](content-strategy.md)
+2. [Content Research](content-research.md)
+3. [Blogging](blogging.md)
+4. [Articles](articles.md)
+5. [Case Studies](case-studies.md)
+6. [E-books](e-books.md)
+7. [Lead Magnets](lead-magnets.md)
+8. [Content Distribution](content-distribution.md)
+9. [Content Repurposing](content-repurposing.md)
+10. [Storytelling](storytelling.md)
+11. [Copywriting](copywriting.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

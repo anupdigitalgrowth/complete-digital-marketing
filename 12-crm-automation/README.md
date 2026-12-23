@@ -41,22 +41,22 @@ CRM field map, pipeline diagram, workflow tests and privacy checklist.
 
 **Answer:** Repeating a request has the intended effect only once, preventing duplicate side effects.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- CRM Fundamentals
-- Lead Management
-- Contact Management
-- Sales Pipelines
-- Lead Qualification
-- Follow-Up
-- Workflow Automation
-- Email Automation
-- Webhooks
-- APIs
-- Data Integration
-- Reporting Automation
+1. [CRM Fundamentals](crm-fundamentals.md)
+2. [Lead Management](lead-management.md)
+3. [Contact Management](contact-management.md)
+4. [Sales Pipelines](sales-pipelines.md)
+5. [Lead Qualification](lead-qualification.md)
+6. [Follow-Up](follow-up.md)
+7. [Workflow Automation](workflow-automation.md)
+8. [Email Automation](email-automation.md)
+9. [Webhooks](webhooks.md)
+10. [APIs](apis.md)
+11. [Data Integration](data-integration.md)
+12. [Reporting Automation](reporting-automation.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

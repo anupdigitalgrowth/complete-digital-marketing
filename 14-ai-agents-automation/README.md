@@ -41,22 +41,22 @@ Architecture diagram, tool contracts, approval checkpoint and test cases.
 
 **Answer:** Before consequential external actions or claims that require trusted judgment.
 
-## Extended study topics
+## Separate topic notes (12)
 
-- AI Agents
-- Agent Workflows
-- Tool Calling
-- APIs
-- Webhooks
-- RAG
-- Knowledge Bases
-- AI Chatbots
-- Lead Qualification
-- CRM Integration
-- Human Approval
-- Workflow Monitoring
+1. [AI Agents](ai-agents.md)
+2. [Agent Workflows](agent-workflows.md)
+3. [Tool Calling](tool-calling.md)
+4. [APIs](apis.md)
+5. [Webhooks](webhooks.md)
+6. [RAG](rag.md)
+7. [Knowledge Bases](knowledge-bases.md)
+8. [AI Chatbots](ai-chatbots.md)
+9. [Lead Qualification](lead-qualification.md)
+10. [CRM Integration](crm-integration.md)
+11. [Human Approval](human-approval.md)
+12. [Workflow Monitoring](workflow-monitoring.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

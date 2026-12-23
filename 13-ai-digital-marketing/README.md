@@ -41,21 +41,21 @@ Prompt library with input examples, model drafts, corrections and evaluation rub
 
 **Answer:** An unsupported generated claim; use source grounding and human verification.
 
-## Extended study topics
+## Separate topic notes (11)
 
-- AI Marketing Fundamentals
-- Prompt Engineering
-- AI Content Creation
-- AI SEO
-- AI Copywriting
-- AI Research
-- AI Analytics
-- AI Ad Optimization
-- AI Customer Research
-- AI Automation
-- AI Marketing Assistants
+1. [AI Marketing Fundamentals](ai-marketing-fundamentals.md)
+2. [Prompt Engineering](prompt-engineering.md)
+3. [AI Content Creation](ai-content-creation.md)
+4. [AI SEO](ai-seo.md)
+5. [AI Copywriting](ai-copywriting.md)
+6. [AI Research](ai-research.md)
+7. [AI Analytics](ai-analytics.md)
+8. [AI Ad Optimization](ai-ad-optimization.md)
+9. [AI Customer Research](ai-customer-research.md)
+10. [AI Automation](ai-automation.md)
+11. [AI Marketing Assistants](ai-marketing-assistants.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

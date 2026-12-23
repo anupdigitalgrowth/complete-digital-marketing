@@ -41,27 +41,27 @@ Content calendar, three sample captions, three creative briefs and a weekly repo
 
 **Answer:** They can reflect different behaviors and potential content value.
 
-## Extended study topics
+## Separate topic notes (17)
 
-- Instagram
-- Facebook
-- LinkedIn
-- YouTube
-- Pinterest
-- X
-- TikTok
-- Social Media Strategy
-- Content Planning
-- Content Calendar
-- Reels
-- Short-Form Content
-- Community Management
-- Engagement
-- Personal Branding
-- Social Media Analytics
-- Social Media Reporting
+1. [Instagram](instagram.md)
+2. [Facebook](facebook.md)
+3. [LinkedIn](linkedin.md)
+4. [YouTube](youtube.md)
+5. [Pinterest](pinterest.md)
+6. [X](x.md)
+7. [TikTok](tiktok.md)
+8. [Social Media Strategy](social-media-strategy.md)
+9. [Content Planning](content-planning.md)
+10. [Content Calendar](content-calendar.md)
+11. [Reels](reels.md)
+12. [Short-Form Content](short-form-content.md)
+13. [Community Management](community-management.md)
+14. [Engagement](engagement.md)
+15. [Personal Branding](personal-branding.md)
+16. [Social Media Analytics](social-media-analytics.md)
+17. [Social Media Reporting](social-media-reporting.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

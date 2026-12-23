@@ -41,21 +41,21 @@ Prospect qualification sheet, outreach drafts, follow-up rules and metrics.
 
 **Answer:** Relevant outreach is more useful, easier to personalize and less likely to become spam.
 
-## Extended study topics
+## Separate topic notes (11)
 
-- Prospect Research
-- LinkedIn Prospecting
-- Local Business Research
-- Cold Email
-- Social Outreach
-- Lead Lists
-- Personalized Outreach
-- Discovery Calls
-- Proposals
-- Follow-Up
-- Referral Systems
+1. [Prospect Research](prospect-research.md)
+2. [LinkedIn Prospecting](linkedin-prospecting.md)
+3. [Local Business Research](local-business-research.md)
+4. [Cold Email](cold-email.md)
+5. [Social Outreach](social-outreach.md)
+6. [Lead Lists](lead-lists.md)
+7. [Personalized Outreach](personalized-outreach.md)
+8. [Discovery Calls](discovery-calls.md)
+9. [Proposals](proposals.md)
+10. [Follow-Up](follow-up.md)
+11. [Referral Systems](referral-systems.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

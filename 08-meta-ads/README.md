@@ -41,25 +41,23 @@ Ad creative briefs, campaign plan, budget assumptions and report.
 
 **Answer:** The same user action may be sent twice; deduplication helps prevent double counting.
 
-## Extended study topics
+## Separate topic notes (13)
 
-- Meta Ads Fundamentals
-- Campaign Structure
-- Audience Research
-- Custom Audiences
-- Lookalike Audiences
-- Meta Pixel
-- Conversions API
-- Lead Generation
-- Conversion Campaigns
-- Retargeting
-- Creative Testing
-- Budget Optimization
-- Campaign Reporting
+1. [Meta Ads Fundamentals](meta-ads-fundamentals.md)
+2. [Campaign Structure](campaign-structure.md)
+3. [Audience Research](audience-research.md)
+4. [Custom Audiences](custom-audiences.md)
+5. [Lookalike Audiences](lookalike-audiences.md)
+6. [Meta Pixel](meta-pixel.md)
+7. [Conversions API](conversions-api.md)
+8. [Lead Generation](lead-generation.md)
+9. [Conversion Campaigns](conversion-campaigns.md)
+10. [Retargeting](retargeting.md)
+11. [Creative Testing](creative-testing.md)
+12. [Budget Optimization](budget-optimization.md)
+13. [Campaign Reporting](campaign-reporting.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
-
-**Simulation only:** plan the campaign without publishing ads or importing real audience lists.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 ## Resources
 

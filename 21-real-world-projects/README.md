@@ -41,28 +41,28 @@ Three standalone portfolio pieces and one capstone case study.
 
 **Answer:** Clear problem, method, artifacts, truthful data status and thoughtful interpretation.
 
-## Extended study topics
+## Separate topic notes (18)
 
-- SEO Audit Project
-- Keyword Research Project
-- Local SEO Project
-- Content Marketing Project
-- Social Media Campaign
-- Google Ads Campaign Simulation
-- Meta Ads Campaign Simulation
-- Landing Page Project
-- CRO Audit
-- GA4 Analytics Dashboard
-- Looker Studio Dashboard
-- Email Automation
-- Lead Generation System
-- CRM Workflow
-- AI Marketing Assistant
-- AI Chatbot
-- Marketing Automation System
-- Complete Client Simulation
+1. [SEO Audit Project](seo-audit-project.md)
+2. [Keyword Research Project](keyword-research-project.md)
+3. [Local SEO Project](local-seo-project.md)
+4. [Content Marketing Project](content-marketing-project.md)
+5. [Social Media Campaign](social-media-campaign.md)
+6. [Google Ads Campaign Simulation](google-ads-campaign-simulation.md)
+7. [Meta Ads Campaign Simulation](meta-ads-campaign-simulation.md)
+8. [Landing Page Project](landing-page-project.md)
+9. [CRO Audit](cro-audit.md)
+10. [GA4 Analytics Dashboard](ga4-analytics-dashboard.md)
+11. [Looker Studio Dashboard](looker-studio-dashboard.md)
+12. [Email Automation](email-automation.md)
+13. [Lead Generation System](lead-generation-system.md)
+14. [CRM Workflow](crm-workflow.md)
+15. [AI Marketing Assistant](ai-marketing-assistant.md)
+16. [AI Chatbot](ai-chatbot.md)
+17. [Marketing Automation System](marketing-automation-system.md)
+18. [Complete Client Simulation](complete-client-simulation.md)
 
-Use this topic list to guide additional practice; it is not a claim that each item has its own standalone lesson.
+Each topic has an individual learning file with practical guidance and examples. The phase-level guide above provides the shared foundation.
 
 Use the [18 project briefs](../portfolio/project-workbook.md) and [case study template](../templates/project-case-study.md).
 

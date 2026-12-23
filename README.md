@@ -9,6 +9,8 @@
 [![Projects](https://img.shields.io/badge/Practice_Projects-18-7C3AED?style=for-the-badge)](portfolio/project-workbook.md)
 [![License](https://img.shields.io/badge/License-MIT-334155?style=for-the-badge)](LICENSE)
 
+[![Topic notes](https://img.shields.io/badge/Topic_Notes-268-0891B2?style=for-the-badge)](topic-index.md)
+
 **Maintained by [Anup Kumar Singh](https://github.com/anupdigitalgrowth), BCA student and Digital Marketing & AI learner.**
 
 [Explore my GitHub profile](https://github.com/anupdigitalgrowth) · [Visit my live portfolio](https://anupdigitalgrowth.github.io/Portfolio/)
@@ -21,12 +23,12 @@ Learn digital marketing by connecting business objectives to strategy, implement
 
 | Learn | Practice | Build |
 |---|---|---|
-| [21 learning modules](#complete-learning-roadmap) | [120-day study plan](roadmap/120-day-study-plan.md) | [18 portfolio project briefs](portfolio/project-workbook.md) |
+| [21 learning modules](#complete-learning-roadmap) · [268 separate topic notes](topic-index.md) | [120-day study plan](roadmap/120-day-study-plan.md) | [18 portfolio project briefs](portfolio/project-workbook.md) |
 | [Official learning resources](resources/official-learning-links.md) | [Marketing KPI formulas](resources/marketing-kpi-formulas.md) | [Downloadable templates](templates/README.md) |
 
 ## Complete Learning Roadmap
 
-Each phase has a substantive guide with learning objectives, concepts, a worked example, practical lab, a deliverable, and an interview-style knowledge check. Extended topic lists guide further learning; not every topic is a standalone lesson.
+Each phase has a guide with learning objectives, concepts, a worked example, a practical lab and a knowledge check. **All 268 original subtopics are now available as separate linked Markdown notes**, with practical examples and implementation guidance. Start with the [complete topic index](topic-index.md).
 
 | Phase | Module | Learning outcome |
 |---:|---|---|
